@@ -8,7 +8,7 @@
 블로그 포스팅 시리즈
 
 <div>
-  <a href="[https://velog.io/@park-hama/series/바닐라-TS-SPA-만들어보기](https://velog.io/@park-hama/series/%EB%B0%94%EB%8B%90%EB%9D%BC-TS-SPA-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)">
+  <a href="https://velog.io/@park-hama/series/%EB%B0%94%EB%8B%90%EB%9D%BC-TS-SPA-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0">
     <img src="https://velog-readme-stats.vercel.app/api?name=park-hama" width=40% />
   </a>
 </div>
